@@ -1,0 +1,8 @@
+<h1>Add a new pet</h1>
+<%= simple_form_for @pet do |f| %>
+  <%= f.input :name %>
+  <%= f.input :location %>
+  <%= f.input :telephone %>
+  <%= f.input :species, collection: Pet::SPECIES %>
+  <%= f.submit class: "btn btn-success" %>
+<% end %>
